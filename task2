@@ -1,0 +1,33 @@
+void insert(t value)
+{
+	Bnode<t>* temp = new Bnode<t> (value);
+		
+	if (root == nullptr)
+	{
+		root = temp;
+		return;
+	}
+	Bnode<t>* curr = root;
+	while (true)
+	{
+		if (value > curr->data)
+		{
+			if (curr->right == nullptr)
+			{
+				curr->right = temp;
+				break;
+			}
+			curr = curr->right;
+		}
+		else
+		{
+			if (curr->left == nullptr)
+			{
+				curr->left = temp;
+				break;
+			}
+			curr = curr->left;
+		}
+
+	}
+•	}

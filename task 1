@@ -1,0 +1,26 @@
+#include<iostream>
+using namespace std;
+
+template <typename t>
+class Bnode
+{
+public:
+	int data;
+	Bnode* left;
+	Bnode* right;
+Bnode(int val):data(val){
+	left = nullptr;
+	right = nullptr;
+}
+};
+template <typename t>
+class BST {
+
+	Bnode<t> * root;
+
+public:
+	BST()
+	{
+		root = nullptr;
+	}
+};
